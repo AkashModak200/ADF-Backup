@@ -7,6 +7,10 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "AZDev01"
 		},
+		"Common_Excel_Files_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'Common_Excel_Files'"
+		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -33,6 +37,9 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
+					},
+					"Common_Excel_Files_connectionString": {
+						"value": "[parameters('Common_Excel_Files_connectionString')]"
 					}
 				}
 			},

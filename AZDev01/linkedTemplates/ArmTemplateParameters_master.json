@@ -5,6 +5,9 @@
 		"factoryName": {
 			"value": "AZDev01"
 		},
+		"Common_Excel_Files_connectionString": {
+			"value": ""
+		},
 		"containerUri": {
 			"value": ""
 		},
