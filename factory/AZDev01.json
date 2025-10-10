@@ -1,0 +1,9 @@
+{
+	"name": "AZDev01",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "028f3a32-73b8-4783-a583-07e0181927ad",
+		"tenantId": "0c921e1c-313b-4a52-8499-77e73b5aa6dd"
+	}
+}
