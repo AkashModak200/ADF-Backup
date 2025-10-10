@@ -1,0 +1,24 @@
+{
+	"name": "Common_CSV_File",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Common_Excel_Files",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "a",
+				"folderPath": "a",
+				"container": "a"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
